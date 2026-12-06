@@ -60,7 +60,7 @@ def render(path):
             f'<a href="{prefix}{target}"' + (' aria-current="page"' if path.relative_to(ROOT).with_suffix('.html').as_posix() == target else '') + f'>{label}</a>'
             for target, label in [('START-HERE.html', 'Start here'), ('CURRICULUM.html', 'Modules'), ('exercises/fictional-capstone.html', 'Practice'), ('ASSESSMENT-RUBRIC.html', 'Check your work')]
         ) + f'<a href="{prefix}index.html#documents">Documents</a>'
-        breadcrumbs = f'<nav class="document-breadcrumbs" aria-label="Breadcrumb"><a href="{prefix}index.html">50 Ways</a><span aria-hidden="true">/</span><a href="{prefix}START-HERE.html">Learning path</a><span aria-hidden="true">/</span><span aria-current="page">{esc(title)}</span></nav>'
+
     public_url = 'https://50ways.loptrlab.com/' + path.relative_to(ROOT).with_suffix('.html').as_posix()
     trail = [('50 Ways', 'https://50ways.loptrlab.com/')]
     if not pixie_document and path.relative_to(ROOT).as_posix() != 'START-HERE.md':
@@ -87,11 +87,11 @@ def render(path):
 <a class="wordmark" href="{prefix}index.html"><span class="number" aria-hidden="true">50</span><span>Ways to Leave Another</span></a>
 <nav aria-label="Document navigation">{navigation}</nav>
 </header>
-<main id="main" class="document-page">{breadcrumbs}<article>
+<main id="main" class="document-page"><article>
 {body}
 <p class="document-source"><a data-source-link="true" href="{esc(path.name, quote=True)}"{source_download}>{source_label}</a> · Presentation does not indicate legal review or clearance. See the document's stated status.</p>
 </article></main>
-<footer><span><a href="{prefix}privacy.html">Privacy</a> · <a href="{prefix}terms.html">Terms</a> · <a href="{prefix}AI-DISCLOSURE.html">AI disclosure</a> · <a href="https://github.com/ibloud/50-ways-to-leave-another/issues/new">Give feedback</a></span><span>&copy; 2026 Dominique Devereaux / Loptr Lab</span><span>Open development record · Not legal advice</span></footer>
+<footer class="site-footer"><nav class="footer-directory" aria-label="Site directory"><strong>50 Ways · Site directory</strong><a href="{prefix}START-HERE.html">Start here</a> · <a href="{prefix}CURRICULUM.html">Modules</a> · <a href="{prefix}ASSESSMENT-RUBRIC.html">Assessment</a> · <a href="{prefix}site-directory.html">All sections &amp; documents</a> · <a href="{prefix}sitemap.xml">XML sitemap</a></nav><nav class="footer-transparency" aria-label="Transparency and participation"><a href="{prefix}privacy.html">Privacy &amp; data</a> · <a href="{prefix}terms.html">Terms</a> · <a href="{prefix}AI-DISCLOSURE.html">Project &amp; AI disclosure</a> · <a href="https://github.com/ibloud/50-ways-to-leave-another/issues/new">Feedback / corrections</a> · <a href="https://github.com/ibloud/50-ways-to-leave-another">Source repository</a></nav><p>Independent project · Third-party resources are external · Not legal advice or rights clearance.</p><p>&copy; 2026 Dominique Devereaux / Loptr Lab · Open development record</p></footer>
 <a class="pixie-launcher" href="https://pixie-project-companion-production.up.railway.app/" aria-label="Open PIXIE Project Companion"><img src="{prefix}assets/pixie-companion-sigil.png" alt="" width="40" height="40"> PIXIE</a>
 </body></html>
 '''
