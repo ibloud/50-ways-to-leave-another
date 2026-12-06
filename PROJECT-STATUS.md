@@ -7,6 +7,12 @@
 **Proposed Charlie role:** lead artist and production coordinator, able under an accepted agreement to propose and coordinate the specialists needed for delivery.  
 **Commercial status:** no final release, clearance, publishing split, or master-ownership agreement has been executed through this repository.
 
+## Development update — 6 December 2026: Living Catalogue
+
+The proposed Living Catalogue editorial and educational framing connects the original EP and screen-series research with creator autonomy, accessible work, care continuity and legacy stewardship. Read [Rebranding Death: Building a Living Catalogue in the Age of the YouTube Effect](docs/living-catalogue.md) for the financial evidence, independent-artist case studies and dated public participation records.
+
+The project remains in pre-production. No new collaboration, commercial commitment, clearance, canon change or production release is established. Use existing contribution, split-sheet, rights-envelope and acceptance controls when considering a production agreement. Jurisdiction-specific production and estate research is maintained in the [Loptr Lab Field Note review (PR #88)](https://github.com/Loptr-Lab/veiled-dominion-engine/pull/88); it is not yet published or independently legally reviewed. The human governance gate remains LOCKED.
+
 ## Proposed site refinement — 29 October 2026
 
 **Review only; not published.** Baseline main commit: `5c15ca71393520827b15607b1317f930ce17796c`. Review branch: `review/curriculum-reading-2026-10-29`. No governance gate, release clearance, production deployment or domain change is approved by this work.
