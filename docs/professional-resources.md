@@ -12,6 +12,10 @@ A resource can inform the project without becoming a project partner, endorser, 
 | Producer Dojo / ill.Gates | Music-production education, sound-design and professional-development ecosystem | Professional resource; potential future programming/collaboration opportunity; no partnership claimed | Attribute public-source material; do not reproduce proprietary course/newsletter material; obtain permission for protected materials, branding, appearances, recordings, or co-branded programming |
 | Thoolie | Music-clearance educational reference | Professional/reference resource | Attribute the source; project controls remain project documentation, not legal advice |
 
+## Creator skills and release promotion
+
+Explore the [Made-Sick creator skills directory](https://made-sick.org/directory.html#resource-marshmallow-academy) for external training leads in camera confidence, short-form editing, marketing and creative business. Marshmallow Academy booking is announced as coming soon; availability, fees and accessibility are unverified. For release promotion, practise one permission-cleared clip or content plan, caption it and request focused feedback before spending. No enrollment, paid opportunity or partnership is implied.
+
 ## Trademark clearance / Before you launch
 
 ### [Thanks Mom — U.S. trademark clearance](https://www.thanksmom.ai/)
