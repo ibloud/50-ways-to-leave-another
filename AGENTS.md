@@ -2,11 +2,11 @@
 
 Scope: this repository. Music-first show development and rights-aware production/education record; portfolio presentation remains separate.
 
-Before work, explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/docs/agent-design-continuity/docs/ECOSYSTEM_INSTRUCTIONS.md)
+Before work, explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md)
 (or `docs/ECOSYSTEM_INSTRUCTIONS.md` in a locally available `ibloud/ibloud.github.io` checkout),
 then the local sources below and any applicable nested `AGENTS.md`.
-A link does not automatically load or inherit instructions. The shared file is under
-review in portfolio PR #59; it is not yet a merged production record. If unavailable,
+A link does not automatically load or inherit instructions. The shared instructions were merged through
+portfolio PR #59. Read the current version on main. If unavailable,
 identify the gap and stop only work dependent on it; do not fabricate its contents.
 Local security, privacy, canon, license, tests and release authority remain local.
 
