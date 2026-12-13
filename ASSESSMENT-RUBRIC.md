@@ -47,3 +47,7 @@ Reasoned alternatives earn credit when they distinguish musical fit from release
 ## AI-MUSIC-001 self-check
 
 For [AI-MUSIC-001](research/ai-music-001.md#module-6-legal-evaluation), reuse all twelve areas, the 0–2 scale, 20/24 threshold and existing stop conditions. No points are added. Check scope and proposed-use status; separate title chains and dated sources (Provenance/Rights); contributions, consent and proposed economics (Contributor fairness); links and holds (Delivery); and reasoned next actions (Reflection). Other areas still apply to the full capstone. An evidenced HOLD can earn full credit; a missing permission called cleared fails the existing stop condition.
+
+## Relationship-conflict release self-check
+
+Apply the existing twelve areas and 20/24 threshold to the [relationship-conflict release decision](exercises/fictional-capstone.md#when-the-diss-track-becomes-evidence). No extra points or new rubric. For Provenance, distinguish allegations, lyrics, court findings and platform decisions. For Contributor fairness and Rights, distinguish recording consent from distribution permission and identify privacy, defamation and true-threat questions. For Delivery and Reflection, record holds, correction/removal paths, and who bears the financial and time costs of amplification. Existing stop conditions apply: private material must not be exposed, and unresolved permission must not be called cleared. A reasoned hold earns credit.
