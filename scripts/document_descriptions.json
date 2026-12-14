@@ -40,5 +40,6 @@
   "templates/contribution-record.html": "Use a fictional practice worksheet to document proposed contributor roles, scope, terms and evidence without transferring ownership.",
   "templates/delivery-checklist.html": "Check audio deliverables, credits, rights records, technical specifications, metadata and acceptance before a production handoff.",
   "templates/rights-envelope.html": "Record asset origin, permissions, permitted uses, economics, attribution and remaining rights questions in a structured worksheet.",
-  "terms.html": "Read the terms of use for the independent 50 Ways music and story development website, its research, resources and experimental prototypes."
+  "terms.html": "Read the terms of use for the independent 50 Ways music and story development website, its research, resources and experimental prototypes.",
+  "research/competition-entry-rights.html": "Understand competition promotional licenses, artist-side music contracts, affordable legal review, Welsh jurisdiction and responsible AI-assisted issue spotting."
 }
