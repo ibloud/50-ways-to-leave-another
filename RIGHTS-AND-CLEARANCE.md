@@ -107,3 +107,7 @@ Do not release, license, pitch as attached talent, train on a contributor, or pu
 The proposed `docs/architecture/rule-catalog.md` operationalizes controls in this file for human review. It does not replace this document or create independent rights requirements.
 
 If the rule catalog, this file, `PROJECT-STATUS.md`, `PROVENANCE.md`, or `AI-DISCLOSURE.md` conflict, implementation stops. Record the contradiction, reconcile the applicable control documents, and only then resume the gate. No control file silently overrides another at runtime.
+
+## Competition and award entry review
+
+Apply the existing rights envelope before any award, festival or competition upload: confirm entrant authority, exact asset/version, permitted uses, territory, term, sublicensing, editing, publicity, training or synthetic-use permissions, optional distribution, indemnity, governing law, and withdrawal or termination. A promotional license may survive a losing entry; retaining ownership does not preserve exclusive control over every use. Save dated terms privately and confirm all contributor permissions cover the actual grant. If any permission, eligibility or obligation remains unresolved, HOLD submission and seek qualified independent advice. See [The Price of Exposure](research/competition-entry-rights.md) and [competition-entry review worksheet](templates/rights-envelope.md#competition-entry-review).
