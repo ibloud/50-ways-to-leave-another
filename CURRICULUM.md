@@ -49,3 +49,7 @@ Use [Loptr Lab Legal & Rights](https://ibloud.github.io/legal-rights/) for the c
 In Season One's romantic-contract theme, use the [relationship-conflict release decision](exercises/fictional-capstone.md#when-the-diss-track-becomes-evidence) in Modules 5 and 6. Examine consent to recording versus distribution, artistic expression versus factual allegations or true threats, and the commercial incentives of amplification. Keep the existing Start → Modules → Practice → Check path, rights envelope and 24-point rubric. Do not reproduce private footage, invite learners to disclose personal experiences, or treat rap lyrics as proof of criminal conduct.
 
 Read the [source and legal authority register](SOURCES.md#rap-battles-privacy-and-expression) alongside the [Atmosphere analysis of the attention economy](https://atmosphere.loptrlab.com/field-notes/paying-billionaires-to-waste-your-time/).
+
+## Module 5 and 6 competition-entry case study
+
+Read [The Price of Exposure](research/competition-entry-rights.md) before accepting an award or festival agreement. Compare retained ownership with mandatory promotional rights, optional distribution, entrant liability, legal fees and governing law. Use the fictional [competition-entry review](templates/rights-envelope.md#competition-entry-review) to record a HOLD or proceed-for-review decision. Keep the existing capstone and 24-point rubric; no submission or legal approval is implied.
