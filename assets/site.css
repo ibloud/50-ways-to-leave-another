@@ -488,7 +488,6 @@ nav summary:focus-visible {
 }
 
 .section-heading>p {
-  max-width: 75ch;
   margin: 1rem 0 0;
   color: var(--muted);
 }
