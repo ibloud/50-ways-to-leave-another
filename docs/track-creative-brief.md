@@ -9,6 +9,10 @@
 
 ## How to Read This Brief
 
+Read the [creator's musical lineage and intergenerational lens](creative-brief.md#musical-lineage) before choosing arrangements. The older woman's memory of jazz, funk, soul and hip-hop is source vocabulary; the daughter inherits creative agency rather than a prescribed style. Preserve the title-track return, the human-authored source and the stated scene constraints. No family reference mandates a sample, voice, BPM or melody.
+
+**Ending continuity:** The final production lets the memory linger without asking the protagonist to return. In the companion story, *Let the Signal Fade* reaches the same freedom as [The Exit Is Still Open](https://playitforward.loptrlab.com/adventure/the-exit-is-still-free/?scene=wolf-sigil#play-story). Preserve the unchanged title-track lyrics and the difference in performance; do not turn this into a new track or another ending.
+
 Each track has four fields:
 
 - **Emotional texture** — what the song feels like from the inside. Not the subject matter — the feeling of inhabiting it.
