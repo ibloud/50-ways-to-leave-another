@@ -67,7 +67,7 @@ presentation, competing themes, blanket overflow clipping or new CSS framework.
 The discovery demo's functional layouts are scoped under body.discovery-demo in the same stylesheet; its search behavior remains separate.
 Align section edges; stack headings above explanatory prose when a side-by-side
 layout creates an empty column. Keep reading lines bounded (existing target
-72–78 characters), but do not push every paragraph into a narrow right-hand rail.
+72–78 characters), but do not push every paragraph into a narrow right-hand rail. General stacked section descriptions should use their available section width; keep explicit `reading-width`, document articles, case notes and invitations bounded. Do not remove a deliberate reading measure to repair a general section.
 Use existing shared spacing tokens/rhythm; component and section gaps express
 relatedness. No tall fixed-height text panels. Review the full page, not only the
 hero. Splash hierarchy: identity → practical purpose → Start here → supporting
