@@ -55,3 +55,7 @@ Read the [source and legal authority register](SOURCES.md#rap-battles-privacy-an
 ## Module 5 and 6 competition-entry case study
 
 Read [The Price of Exposure](research/competition-entry-rights.md) before accepting an award or festival agreement. Compare retained ownership with mandatory promotional rights, optional distribution, entrant liability, legal fees and governing law. Use the fictional [competition-entry review](templates/rights-envelope.md#competition-entry-review) to record a HOLD or proceed-for-review decision. Keep the existing capstone and 24-point rubric; no submission or legal approval is implied.
+
+## From story ownership to audience development
+
+Use [The Cost of an Unwritten Agreement](docs/battle-the-beast-legal-pathways.md#the-cost-of-an-unwritten-agreement) and [the fan-fiction and contest comparison](research/competition-entry-rights.md#from-fan-fiction-to-an-owned-production) in Module 5. For Modules 4–6, test [author-owned development and audience cultivation](research/competition-entry-rights.md#author-owned-development-and-audience-cultivation) using the same fictional capstone and waterfall. Keep the 24-point rubric, private evidence, optional participation and independent professional-review gates; no real contest entry, adaptation or rights transfer is required.
