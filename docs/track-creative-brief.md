@@ -9,6 +9,8 @@
 
 ## How to Read This Brief
 
+Read the [creator's musical lineage and intergenerational lens](creative-brief.md#musical-lineage) before choosing arrangements. The older woman's memory of jazz, funk, soul and hip-hop is source vocabulary; the daughter inherits creative agency rather than a prescribed style. Preserve the title-track return, the human-authored source and the stated scene constraints. No family reference mandates a sample, voice, BPM or melody.
+
 Each track has four fields:
 
 - **Emotional texture** — what the song feels like from the inside. Not the subject matter — the feeling of inhabiting it.
