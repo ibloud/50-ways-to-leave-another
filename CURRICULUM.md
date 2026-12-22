@@ -40,6 +40,18 @@ The curriculum now includes an interactive-narrative specialization using **[Inp
 
 Use the optional [story/video/lyric campaign example](exercises/fictional-capstone.md#promotional-campaign-example-a-story-reference-is-not-lyric-clearance) to separate source links or embeds, limited quotation for commentary, and lyric adaptation. Record evidence and a proceed/hold decision before promotional release. This supplements the existing rights-envelope practice without changing rubric points or claiming legal approval.
 
+If collaborators, audiences or distribution cross borders, use the optional [cross-border commission exercise](exercises/fictional-capstone.md#cross-border-commission-one-agreement-more-than-one-country) to distinguish governing law, dispute forum and licensed territory. Choose Contract Law 101 reading for the relevant jurisdiction; a course does not clear a release.
+
 ## Legal & Rights research extensions
 
 Use [Loptr Lab Legal & Rights](https://ibloud.github.io/legal-rights/) for the cross-project source index. Module 5 adds the [brand-stewardship exercise](research/brand-stewardship.md); Modules 4–6 may use [ENTERPRISE-001: The $1 Founder and Paid Team](research/enterprise-001.md) to compare fictional governance, compensation and separate benefits/housing reporting questions. These extend the existing capstone and 24-point rubric. Professional review remains PENDING; personal evidence stays private.
+
+## When the diss track becomes evidence
+
+In Season One's romantic-contract theme, use the [relationship-conflict release decision](exercises/fictional-capstone.md#when-the-diss-track-becomes-evidence) in Modules 5 and 6. Examine consent to recording versus distribution, artistic expression versus factual allegations or true threats, and the commercial incentives of amplification. Keep the existing Start → Modules → Practice → Check path, rights envelope and 24-point rubric. Do not reproduce private footage, invite learners to disclose personal experiences, or treat rap lyrics as proof of criminal conduct.
+
+Read the [source and legal authority register](SOURCES.md#rap-battles-privacy-and-expression) alongside the [Atmosphere analysis of the attention economy](https://atmosphere.loptrlab.com/field-notes/paying-billionaires-to-waste-your-time/).
+
+## Module 5 and 6 competition-entry case study
+
+Read [The Price of Exposure](research/competition-entry-rights.md) before accepting an award or festival agreement. Compare retained ownership with mandatory promotional rights, optional distribution, entrant liability, legal fees and governing law. Use the fictional [competition-entry review](templates/rights-envelope.md#competition-entry-review) to record a HOLD or proceed-for-review decision. Keep the existing capstone and 24-point rubric; no submission or legal approval is implied.

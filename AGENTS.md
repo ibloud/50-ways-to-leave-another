@@ -1,48 +1,10 @@
-# Repository instruction entry — ibloud/50-ways-to-leave-another
+# Shared ecosystem instructions — 50 Ways to Leave Another
 
-Scope: this repository. Music-first show development and rights-aware production/education record; portfolio presentation remains separate.
+Before editing, explicitly read the [current shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md) as well as this file and the locally applicable brand, contribution, privacy, rights, and release guidance. A link alone does not establish that those instructions were read. Review the current repository, existing assignments and relevant PRs before creating parallel work. Reuse available native tools and approved assets before introducing new services or spending. Preserve original art, authorship, rights records, approved reading measures and existing governance holds.
 
-Before work, explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md)
-(or `docs/ECOSYSTEM_INSTRUCTIONS.md` in a locally available `ibloud/ibloud.github.io` checkout),
-then the local sources below and any applicable nested `AGENTS.md`.
-A link does not automatically load or inherit instructions. The shared instructions were merged through
-portfolio PR #59. Read the current version on main. If unavailable,
-identify the gap and stop only work dependent on it; do not fabricate its contents.
-Local security, privacy, canon, license, tests and release authority remain local.
+Shared guidance does not override repository-specific canon, privacy, security, licensing, legal review or release authority. Governance remains locked; no release or paid work is authorized by this entry. Keep private materials and participant data out of the repository. Distinguish factual evidence from proposals and code-level checks from physical iPad/VoiceOver acceptance. Implement accessible controls and preserve explicit consent and exit paths; native acceptance is tester work and remains unverified until observed.
 
-## Local essentials and sources
-
-Preserve existing art, graded background, assets/site.css ownership and the limited PR #82 correction. Counsel/owner reuse gates remain; a public educational document is not clearance. Do not publish private correspondence, contracts, recordings, stems or likeness/voice-training material without authority. Keep generated reading pages with their Markdown sources.
-
-Read: [README.md](README.md), [START-HERE.md](START-HERE.md), [brand-guidelines.md](brand-guidelines.md), [CONTRIBUTOR-POLICY.md](CONTRIBUTOR-POLICY.md), [RIGHTS-AND-CLEARANCE.md](RIGHTS-AND-CLEARANCE.md), [privacy.md](privacy.md), [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md), [LICENSE.md](LICENSE.md).
-Inspect existing changes, open issues/PRs and unpublished work before creating a duplicate.
-Use the current contribution entry in README and the local contribution policy where present;
-record ideas as proposals, not automatic assignments. Identify exact source conflicts and
-preserve behavior; do not invent precedence or relax a hold.
-
-## Existing work
-
-Existing [rights-aware education PR #88](https://github.com/ibloud/50-ways-to-leave-another/pull/88) and held cinematic PR #87 are separate from instruction discovery.
-
-## Checks and release boundary
-
-Commands confirmed in local scripts/configuration (not a claim of current passing results):
-
-- `python3 scripts/build_documents.py`
-- `python3 scripts/build_documents.py --check`
-
-CNAME 50ways.loptrlab.com is configured; owner-preview gates remain. Current live/review deployments unverified.
-No merge, deploy, release, DNS, authentication or infrastructure change is authorized
-by this instruction structure. Preserve existing palettes, symbols, stylesheet ownership,
-privacy and governance gates. Report committed documentation, checks, previews, merged
-source and observed live behavior separately. Automated checks do not establish physical
-iPad/Safari/VoiceOver acceptance. MCP tools do not automatically discover or enforce this file.
-
-No nested AGENTS.md was found in the inspected revision; add one only for materially different directory requirements.
-
----
-
-## Retained project instructions
+Read [README.md](README.md), [START-HERE.md](START-HERE.md), [brand-guidelines.md](brand-guidelines.md), [CONTRIBUTOR-POLICY.md](CONTRIBUTOR-POLICY.md), [RIGHTS-AND-CLEARANCE.md](RIGHTS-AND-CLEARANCE.md), [privacy.md](privacy.md), [RELEASE-CHECKLIST.md](RELEASE-CHECKLIST.md) and [LICENSE.md](LICENSE.md), as relevant.
 
 # Required brand authority
 

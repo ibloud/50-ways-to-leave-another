@@ -47,3 +47,19 @@ Reasoned alternatives earn credit when they distinguish musical fit from release
 ## AI-MUSIC-001 self-check
 
 For [AI-MUSIC-001](research/ai-music-001.md#module-6-legal-evaluation), reuse all twelve areas, the 0–2 scale, 20/24 threshold and existing stop conditions. No points are added. Check scope and proposed-use status; separate title chains and dated sources (Provenance/Rights); contributions, consent and proposed economics (Contributor fairness); links and holds (Delivery); and reasoned next actions (Reflection). Other areas still apply to the full capstone. An evidenced HOLD can earn full credit; a missing permission called cleared fails the existing stop condition.
+
+## Relationship-conflict release self-check
+
+Apply the existing twelve areas and 20/24 threshold to the [relationship-conflict release decision](exercises/fictional-capstone.md#when-the-diss-track-becomes-evidence). No extra points or new rubric. For Provenance, distinguish allegations, lyrics, court findings and platform decisions. For Contributor fairness and Rights, distinguish recording consent from distribution permission and identify privacy, defamation and true-threat questions. For Delivery and Reflection, record holds, correction/removal paths, and who bears the financial and time costs of amplification. Existing stop conditions apply: private material must not be exposed, and unresolved permission must not be called cleared. A reasoned hold earns credit.
+
+## Cross-border commission self-check
+
+Use the existing twelve areas, 0–2 scale, 20/24 threshold and stop conditions for the [cross-border capstone exercise](exercises/fictional-capstone.md#cross-border-commission-one-agreement-more-than-one-country). This is guidance, not a separate score.
+
+| Existing area | Evidence to look for in this exercise |
+| --- | --- |
+| Provenance | Dated source for the signed permission, human creator, proposed use and disputed repost; distinguish case holdings from application to new facts |
+| Contributor fairness and Rights | Separate ownership from the licensed screening; name the exact media, territories, term, edits, credit and fee to agree before expanding the license |
+| Delivery and Reflection | Put the decision in the rights envelope and delivery package; distinguish governing law, forum, local-law questions and practical enforcement; name who can resolve the hold and what evidence would change it |
+
+The other areas still apply to the full capstone. A documented hold can earn full credit; calling uncleared material cleared or exposing private records still fails the existing stop conditions.
