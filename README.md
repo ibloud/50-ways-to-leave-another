@@ -2,7 +2,7 @@
 
 ## Brand authority
 
-Read [brand-guidelines.md](brand-guidelines.md) and [maintainer instructions](https://github.com/ibloud/50-ways-to-leave-another/blob/main/AGENTS.md) before editing. The owner-authorized PR #82 correction supersedes the earlier layout freeze below; original artwork and the graded background stay. Implementation requires preview approval.
+Read [brand-guidelines.md](brand-guidelines.md) and [maintainer instructions](https://github.com/ibloud/50-ways-to-leave-another/blob/main/AGENTS.md) before editing. Explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md) as well; the local authorization and governance boundaries remain in force. The owner-authorized PR #82 correction supersedes the earlier layout freeze below; original artwork and the graded background stay. Implementation requires preview approval.
 
 ## Website presentation and review status
 
