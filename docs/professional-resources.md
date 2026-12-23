@@ -16,6 +16,10 @@ A resource can inform the project without becoming a project partner, endorser, 
 
 Explore the [Made-Sick creator skills directory](https://made-sick.org/directory.html#resource-marshmallow-academy) for external training leads in camera confidence, short-form editing, marketing and creative business. Marshmallow Academy booking is announced as coming soon; availability, fees and accessibility are unverified. For release promotion, practise one permission-cleared clip or content plan, caption it and request focused feedback before spending. No enrollment, paid opportunity or partnership is implied.
 
+## Film and television market preparation
+
+[Black Film Market / Pre-Market](black-film-market.md) is a potential professional education and pitch-development route, with February 1 registration announced, live online programming beginning in March and April showcase submissions/pass availability. Use the existing story, budget, rights and accessibility package; verify actual eligibility, fees and submission terms before registering or disclosing work. No partnership, financing or selection is implied.
+
 ## Trademark clearance / Before you launch
 
 ### [Thanks Mom — U.S. trademark clearance](https://www.thanksmom.ai/)
