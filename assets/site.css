@@ -36,7 +36,7 @@
 
 html {
   scroll-behavior: smooth;
-  font-size: 18px;
+  font-size: 112.5%;
   scroll-padding-top: 1rem;
 }
 
@@ -2105,3 +2105,33 @@ body.discovery-demo .pixie-launcher { background:var(--cream);color:var(--ink); 
 }
 
 .site-footer{max-width:var(--max);margin:2rem auto 0;padding:1.5rem 1.25rem 2rem;border-top:1px solid var(--line);display:grid;gap:.85rem;color:var(--muted);font-size:.95rem}.site-footer nav{line-height:1.9}.site-footer a{color:var(--cream);text-underline-offset:3px}.site-footer p{margin:0}.footer-directory strong{display:block;color:var(--cream);margin-bottom:.25rem}
+
+/* Editorial documents only: maintain the existing site palette and campaign hero. */
+@layer site {
+  body:not(.classroom) .document-page article,
+  .case-note {
+    font-size: 1.111111rem;
+    line-height: 1.7;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  body:not(.classroom) .document-page article h1,
+  .case-note h1 {
+    font-size: clamp(1.777778rem, 3vw, 2.666667rem);
+    line-height: 1.2;
+  }
+  body:not(.classroom) .document-page article h2,
+  .case-note h2 {
+    font-size: clamp(1.444444rem, 2.2vw, 1.777778rem);
+    line-height: 1.3;
+  }
+  body:not(.classroom) .document-page article h3,
+  .case-note h3 {
+    font-size: clamp(1.111111rem, 1.8vw, 1.333333rem);
+    line-height: 1.4;
+  }
+  body:not(.classroom) .document-page article p,
+  .case-note p { margin-block: 1em; }
+  body:not(.classroom) .document-page article :is(table, .document-source) { font-size: inherit; }
+  body:not(.classroom) .document-page article :is(img, video, iframe) { max-inline-size: 100%; }
+}
