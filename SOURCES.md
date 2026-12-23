@@ -119,3 +119,10 @@ The 2026 Wattys PDF title, entry dates, eligibility and §§ 7–11 were inspect
 Scribe's origin and successor-company pages and Tucker Max's current biography are first-party accounts, not independent verification of insolvency claims or customer contract terms. The 2025 WEBTOON Form 10-K is issuer-reported historical financial evidence; YouTube's 2024 BookTube view measure and current Analytics guidance are platform-reported. Proposed pilot figures and revenue routes are explicitly illustrative, not market-size estimates, guarantees or partnership claims. No private relationship, family, business, participant or publishing records were used or disclosed. Corrections: [contact](mailto:questions@loptrlab.com). Independent legal review: **PENDING**.
 
 Potential interoperability products: Offprint homepage and March 28, 2026 terms; Leaflet manual; BookHive homepage; Standard.site introduction and AT Protocol repository specification were retrieved December 22. Public capabilities are provider descriptions, not a demonstrated integration or guaranteed portability of every media asset or private record. No sign-in or outreach performed.
+
+## Black Film Market Pre-Market — December 23, 2026
+
+- [Organizer's Pre-Market page](https://blackfilmmarket.com/pre-market), reviewed December 23: online series starting March, registration opens February 1; pricing and detailed schedule pending. Owner screenshot matches the current public page.
+- [Organizer market program, showcase and passes](https://blackfilmmarket.com/), reviewed December 23: inaugural Los Angeles market fall 2027, April pitch submissions and passes, selected creatives pitch live, Greenlit packaging and Cindee ticketing partner listings. No selection, individual meetings, actual financing or exact fall dates established.
+- [TruJuLo Media Build Notes, December 22](https://www.youtube.com/watch?v=-4bHfQYPUWs): public description expressly corrects the earlier January reference to March.
+- Internal roadmap: [Black Film Market and 50 Ways](docs/black-film-market.md); December prep archive retained. No private material, signup, purchase or outreach authorized by these sources.
