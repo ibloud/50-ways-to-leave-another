@@ -58,6 +58,8 @@ The supervisor is being asked to evaluate: *does this project warrant developmen
 
 ## What Music Supervisors Need From This Project (CTRL Camp Framework)
 
+**December 2026 review:** This historical development memo is not an actual agency submission, rights clearance or representation agreement. [CTRL Camp’s published supervisor guidance](https://ctrlcamp.com/what-music-supervisors-actually-listen-for/) excludes AI music for sync pitching. The existing Suno demo is an internal concept audition, not a pitch to CTRL Camp, sus3 Music or a human-only music supervisor. Before entering any commercial lane, confirm the human-authored composition, independently original human arrangement and performance (including any disclosed assistance), both rights chains, and the specific recipient’s current policy; a re-recording alone does not erase the provenance of generated material. See the [separate human, assisted and AI-accepting paths](professional-resources.md#sync-licensing-choose-the-path-before-making-the-pitch). This note does not change the EP, grant rights or authorize outreach.
+
 Per CTRL Camp's published guidance on what music supervisors actually filter for — emotional tone, lyrical flexibility, edit points, and clearance readiness — here is how this project addresses each:
 
 ### Emotional tone
