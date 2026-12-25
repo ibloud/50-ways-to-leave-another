@@ -2,8 +2,8 @@
 brand: 50 Ways to Leave Another
 owner: Dominique Devereaux
 scope: This repository; does not redefine Made-Sick or PIXIE
-status: Consolidated owner direction; implementation remains review-only
-reviewed: 2026-10-29
+status: Consolidated owner direction; accepted homepage baseline, subsequent changes review-only
+reviewed: 2026-12-25
 stylesheet: assets/site.css
 ---
 # 50 Ways brand guidelines
@@ -11,11 +11,12 @@ stylesheet: assets/site.css
 ## Authority and use
 Read this file and AGENTS.md before changing copy, UI, images or CSS. Reuse current
 source and the existing PR before creating anything. Owner instructions supersede
-older preservation restrictions: the 29 October request authorizes correction of
-the splash, spacing, learning templates and persistent PIXIE entry, preserving the
-graded background and original artwork. Publication still needs preview approval.
-This file consolidates existing direction; new implementation is proposed, not
-proof of accepted visual design. Historical creative strategy stays in
+older preservation restrictions: the 29 October correction and 25 December 2026
+approval of [PR #108](https://github.com/ibloud/50-ways-to-leave-another/pull/108)
+establish the accepted homepage baseline, preserving the graded background,
+original artwork and persistent PIXIE entry. Proposed changes still need review
+and owner publication approval. The approved source is not proof of full device
+or accessibility acceptance. Historical creative strategy stays in
 [docs/brand-strategy.md](docs/brand-strategy.md), which must link here.
 
 ## Purpose, audience and promise
@@ -54,8 +55,8 @@ palette. Literal values belong in shared tokens, not individual pages.
 | link/accent | #f06a4d | Existing links and emphasis |
 | identity accent | #d7a84c | Restrained gold signals |
 
-Georgia/Times serif is the established display face. Inter/system sans is the
-reading face. Semantic roles: display for the main title only; headline for major
+Fraunces is the approved homepage title face; Georgia/Times serif remains the
+established secondary display face. Inter/system sans is the reading face. Semantic roles: display for the main title only; headline for major
 sections; title for item headings; body for explanations; label for controls and
 metadata. Use sentence case, normal tracking and real heading levels. Never shrink
 body text to solve layout or use a giant label to imitate hierarchy.
@@ -70,8 +71,9 @@ layout creates an empty column. Keep reading lines bounded (existing target
 72–78 characters), but do not push every paragraph into a narrow right-hand rail. General stacked section descriptions should use their available section width; keep explicit `reading-width`, document articles, case notes and invitations bounded. Do not remove a deliberate reading measure to repair a general section.
 Use existing shared spacing tokens/rhythm; component and section gaps express
 relatedness. No tall fixed-height text panels. Review the full page, not only the
-hero. Splash hierarchy: identity → practical purpose → Start here → supporting
-artwork/context. Graded background is brand expression, not evidence of Material
+hero. Homepage hierarchy: story/music → practical learning action → applied examples
+→ searchable resources → help. The text-led hero uses Fraunces for the title
+and a complementary typographic story panel, not duplicate social-card art. Graded background is brand expression, not evidence of Material
 compliance. Avoid centered multi-line body copy and forced title line breaks.
 
 ## Controls and PIXIE presence
@@ -146,4 +148,62 @@ controls, other headings and document typography are preserved. Normal tracking,
 responsive size and selectable text remain. Source: Google Fonts ofl/fraunces;
 assets/fonts/Fraunces-variable.ttf with adjacent Fraunces-OFL.txt (SIL OFL 1.1).
 Softness/wonky axes express this proposed display treatment; they are not a change
-to the owner-approved body typography. Owner preview acceptance remains pending.
+to the owner-approved body typography. The 25 December owner-approved homepage implementation retains that title treatment;
+ongoing physical-device testing remains separate.
+
+
+## Approved homepage editorial flow — 25 December 2026
+
+The owner accepted the streamlined learning homepage in
+[PR #108](https://github.com/ibloud/50-ways-to-leave-another/pull/108), merged as
+`cd3e0c42702740dd5bf05694d582c34a2e21a175`. The canonical public site is
+https://50ways.loptrlab.com/; the producer pitch remains a separate portfolio
+destination at https://ceo.loptrlab.com/ecosystem/projects/50-ways/. The homepage
+is the behind-the-scenes learning studio, not the production pitch duplicated.
+
+1. **The story and music.** Lead with the premise, selectable title and one
+   prominent Start here action. A secondary route opens the music comparison.
+   The complementary story panel shows the working demo, intermediate forms and
+   finished recording. Do not repeat the social-preview title graphic in the hero;
+   preserve that original asset and social metadata unchanged.
+2. **Learn by doing.** Keep Start → Modules → Practice → Review as a visible,
+   direct route to actual activities and a reviewable package.
+3. **See it in action.** Present the original EP/series development, disclosed
+   listening comparison, Making Waves lab and documented case studies before
+   the research archive. Keep useful links, clear proposed/actual distinctions,
+   and relevant examples. Reuse approved visual and media assets; never force
+   unrelated decorative imagery into the layout.
+4. **Research and resources.** Use the existing
+   [site directory](site-directory.html) to search and retrieve examples,
+   worksheets, references and disclosures without requiring sign-in or a new
+   service. Keep the complete directory usable without JavaScript, filter locally,
+   announce results and provide a clear/reset control. Preserve all original
+   deep links and source status. Made-Sick remains the ecosystem resource directory.
+5. **Get help.** Make the current PIXIE Project Companion and qualified professional
+   review clear, separate destinations. Preserve the original launcher, legal
+   limits, privacy/consent and voluntary participation boundaries.
+
+### Editorial accessibility and media
+
+Use the shared 20px-equivalent reading token (`1.111111rem` with this site's
+112.5% root) and unitless 1.7 line height for ordinary reading content. Retain
+distinct display, heading, control and metadata roles. Use readable contrast,
+responsive content-driven grids, visible focus and meaningful semantic controls.
+Verify 320/390/820/1440px layouts at normal and doubled text size, keyboard
+navigation, clear/reset and no-JavaScript directory navigation. Do not shrink
+button labels to fit; adjust available space first. Preserve consent-gated external
+players, fallback source links, accessible titles and disclosed recording status.
+Do not fetch, re-host or embed additional media without confirmed permissions and
+appropriate privacy controls. Native iPad/Safari and VoiceOver acceptance must be
+observed independently; browser checks do not certify them.
+
+### Release workflow
+
+Maintain the one authoritative `assets/site.css`, existing static repository and
+GitHub Pages canonical host. Preserve source Markdown and generated HTML parity.
+Use one batched review PR per related work, check existing CI and obtain owner
+approval before production merge; do not create manual Vercel previews or new
+hosting. Verify the canonical HTTPS page and requested assets after deployment.
+Report exact commits, check results, actual live behavior, and unverified device
+acceptance separately. No design update changes legal clearance, contracts,
+partner status, governance holds, or deployment authority.

@@ -9,17 +9,32 @@ Read [README.md](README.md), [START-HERE.md](START-HERE.md), [brand-guidelines.m
 # Required brand authority
 
 Read [brand-guidelines.md](brand-guidelines.md) before any design, copy, image or
-CSS change. The owner's 29 October correction supersedes the old homepage-layout
-freeze below for PR #82 only. Preserve original art and graded background; preview
-before publication. Do not substitute icons or invent approvals. Read relevant
-Material 3 skill references before claiming alignment, and document blocked checks.
+CSS change. The owner's 29 October correction (PR #82) and 25 December
+2026 audience-first homepage approval ([PR #108](https://github.com/ibloud/50-ways-to-leave-another/pull/108))
+supersede the earlier layout freeze for these accepted changes. Preserve original
+art and graded background; review proposed changes before publication. Read the
+shared Material 3 references and local brand guidance before making UI changes;
+document blocked checks. Do not substitute icons, themes, hosts or invent approvals.
 
 # Site presentation and completion requirements
 
-Dominique's direction, 18 October 2026: preserve the existing visual style of
-50 Ways to Leave Another. Do not redesign the homepage, replace its palette,
-typography, artwork or layout, or introduce a new framework for document pages.
-Use the existing assets/site.css and matching document-specific layout rules.
+Preserve the approved 50 Ways identity and audience-first homepage flow. The
+homepage serves independent creators learning production; the portfolio pitch is a
+separate destination. Keep a readable text hero and a meaningful secondary visual
+(the working demo to finished recording), not a duplicate social-card headline.
+The approved order is story/music → learn by doing → applied examples/listening
+→ research/resources → help. Keep the four learning steps directly reachable;
+use the existing searchable site directory and preserve content, deep links,
+resource citations, legal disclosures and the persistent PIXIE entry.
+
+Use the existing `assets/site.css`, scoped functional layouts and matching
+document styles. Do not replace the palette, Fraunces homepage title, artwork,
+media-consent behavior or introduce a framework or separate site. Follow the
+shared 20px-equivalent editorial reading scale and unitless 1.7 leading; test
+narrow phone, tablet, desktop and 200% text sizing, visible focus, contrast and
+keyboard interaction. Relevant media must be permissioned, consent-gated where
+external, and accompanied by accessible names and direct source links. Test
+resource search, empty results, reset and no-JavaScript navigation.
 
 Public reading paths must lead to readable HTML, including links between
 curriculum, research, guides and templates. Keep Markdown as editable source and
@@ -31,7 +46,12 @@ Run `python3 scripts/build_documents.py` after Markdown edits. Install the pinne
 dependency in requirements-docs.txt. Run `python3 scripts/build_documents.py --check`
 to check reproducibility, local HTML links, fragments and image/style targets.
 Commit generated HTML with source changes so the existing static host can serve
-it without a new hosting system or client-side Markdown renderer.
+it without a new hosting system or client-side Markdown renderer. GitHub Pages
+at https://50ways.loptrlab.com/ is the canonical public destination; use the
+existing repository review and CI process, one batched PR for related changes,
+and owner approval before merge. Do not create manual preview deployments,
+change DNS/hosting or present an unrelated preview as canonical. After an
+approved merge verify the actual public response, assets and relevant behavior.
 
 Report source changes, passing checks, deployment status and observed live
 behavior separately. A merged PR or an existing link target is not evidence that
