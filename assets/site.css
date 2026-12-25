@@ -2135,3 +2135,173 @@ body.discovery-demo .pixie-launcher { background:var(--cream);color:var(--ink); 
   body:not(.classroom) .document-page article :is(table, .document-source) { font-size: inherit; }
   body:not(.classroom) .document-page article :is(img, video, iframe) { max-inline-size: 100%; }
 }
+
+
+/* 50 Ways homepage and existing directory: audience-first reading flow.
+   Keep the established palette, Fraunces wordmark, and one shared stylesheet. */
+@layer site {
+  .home-flow, .directory-page {
+    --home-reading: 1.111111rem; /* 20px with the existing 112.5% root */
+  }
+  .home-flow main, .directory-page main {
+    font-size: var(--home-reading);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+  .home-flow .section p:not(.eyebrow):not(.card-kicker):not(.seminar-date),
+  .home-flow .section li,
+  .home-flow .disclosure,
+  .home-flow .document-grid em,
+  .directory-page .section-heading p:not(.eyebrow),
+  .directory-page .document-grid em,
+  .directory-page .directory-search {
+    font-size: var(--home-reading);
+    line-height: 1.7;
+  }
+  .home-flow .hero {
+    align-items: center;
+    padding-block: clamp(2rem,5vw,4rem);
+  }
+  .home-flow .hero .lede {
+    font-size: clamp(1.111111rem,2vw,1.35rem);
+    line-height: 1.7;
+    margin-block: 1.2rem 1.5rem;
+  }
+  .home-flow .hero .home-title {
+    font-size: clamp(2.2rem,5.6vw,4rem);
+    overflow-wrap: normal;
+  }
+  .home-flow .story-panel {
+    min-width: 0;
+    padding: clamp(1.25rem,3vw,2rem);
+    border: 1px solid var(--line);
+    border-left: .28rem solid var(--coral);
+    border-radius: 12px;
+    background: var(--surface-2);
+  }
+  .home-flow .story-panel-stage {
+    font-family: var(--font-display);
+    font-size: clamp(1.65rem,3.4vw,2.5rem);
+    line-height: 1.2;
+    margin-block: .65rem;
+  }
+  .home-flow .story-panel-resolution { color: var(--coral); }
+  .home-flow .story-panel-transition {
+    margin-block: .8rem;
+    padding-block: .65rem;
+    border-block: 1px solid var(--line);
+    color: var(--muted);
+  }
+  .home-flow .story-panel-note { color: var(--muted); }
+  .home-flow .home-chapter {
+    padding-top: clamp(2rem,4vw,3rem);
+    border-top: 1px solid var(--line);
+    border-bottom: 0;
+  }
+  .home-flow .home-chapter h2,
+  .home-flow #learning-path h2,
+  .directory-page h1 {
+    font-size: clamp(1.777778rem,3vw,2.666667rem);
+    line-height: 1.2;
+  }
+  .home-flow .home-chapter .eyebrow,
+  .home-flow #learning-path .eyebrow { margin-bottom: .4rem; }
+  .home-flow .chapter-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: .55rem;
+    margin-top: 1rem;
+  }
+  .home-flow .chapter-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    max-width: 100%;
+    padding: .45rem .8rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--cream);
+    text-underline-offset: .2em;
+  }
+  .home-flow .chapter-links a:hover { border-color: var(--gold); }
+  .home-flow .chapter-links a:first-child {
+    background: var(--surface-2);
+    border-color: var(--violet-text);
+  }
+  .home-flow .home-listening-title { margin-top: 2rem; }
+  .home-flow .learning-route {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .home-flow .learning-route li { border-radius: 12px; }
+  .home-flow .learning-route a {
+    display: inline-block;
+    min-height: 48px;
+    color: var(--cream);
+  }
+  .home-flow .status-strip {
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,9.5rem),1fr));
+  }
+  .home-flow .status-strip div { min-width: 0; }
+  .home-flow .document-grid, .directory-page .document-grid {
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr));
+  }
+  .home-flow .document-grid a, .directory-page .document-grid a {
+    min-width: 0;
+    min-height: 0;
+    border-radius: 12px;
+    gap: .4rem;
+  }
+  .home-flow .document-grid strong, .directory-page .document-grid strong {
+    margin: .45rem 0 .15rem;
+    font-size: 1.35rem;
+    line-height: 1.3;
+  }
+  .home-flow .principle-grid > article, .home-flow .listen-card {
+    min-width: 0;
+  }
+  .home-flow .button, .directory-page .button {
+    max-width: 100%;
+    text-align: center;
+    white-space: normal;
+  }
+  .home-flow .button.primary:hover, .home-flow .button.primary:focus-visible {
+    background: var(--violet-text);
+    color: var(--ink);
+  }
+  .directory-page .directory-search {
+    padding: 1rem;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    margin-block: 1.25rem;
+  }
+  .directory-page .directory-search label { display: block; font-weight: 700; margin-bottom: .5rem; }
+  .directory-page .directory-search-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+  }
+  .directory-page .directory-search input {
+    flex: 1 1 14rem;
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    padding: .6rem .8rem;
+    background: var(--ink);
+    color: var(--cream);
+    border: 1px solid var(--muted);
+    border-radius: 8px;
+  }
+  .directory-page .directory-search input::placeholder { color: var(--muted); }
+  .directory-page .directory-search button { background: var(--surface-2); cursor: pointer; }
+  .directory-page [data-directory-status] { margin: .6rem 0 0; color: var(--muted); }
+  @media (max-width: 900px) {
+    .home-flow .hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  }
+  @media (max-width: 600px) {
+    .home-flow .learning-route { grid-template-columns: 1fr; }
+    .home-flow .hero .home-title { font-size: clamp(2rem,9vw,3.2rem); }
+    .home-flow .chapter-links { gap: .5rem; }
+  }
+}
