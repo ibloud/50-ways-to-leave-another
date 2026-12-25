@@ -2,13 +2,14 @@
 
 ## Brand authority
 
-Read [brand-guidelines.md](brand-guidelines.md) and [maintainer instructions](https://github.com/ibloud/50-ways-to-leave-another/blob/main/AGENTS.md) before editing. Explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md) as well; the local authorization and governance boundaries remain in force. The owner-authorized PR #82 correction supersedes the earlier layout freeze below; original artwork and the graded background stay. Implementation requires preview approval.
+Read [brand-guidelines.md](brand-guidelines.md) and [maintainer instructions](https://github.com/ibloud/50-ways-to-leave-another/blob/main/AGENTS.md) before editing. Explicitly read the [shared ecosystem instructions](https://github.com/ibloud/ibloud.github.io/blob/main/docs/ECOSYSTEM_INSTRUCTIONS.md) as well; the local authorization and governance boundaries remain in force. The owner-authorized PR #82 correction and 25 December 2026 approved homepage flow in [PR #108](https://github.com/ibloud/50-ways-to-leave-another/pull/108) establish the current baseline; original artwork and the graded background stay. Subsequent changes require review and publication approval.
 
 ## Website presentation and review status
 
-Preserve the existing visual style: palette, typography, artwork and homepage
-layout are intentional. Reader-facing documents use the same visual system;
-this is not a redesign. See [maintainer instructions](https://github.com/ibloud/50-ways-to-leave-another/blob/main/AGENTS.md).
+Preserve the approved visual identity and homepage journey: story/music,
+learn by doing, applied examples, searchable research/resources and help.
+Reader-facing documents use the same visual system; the producer pitch remains
+a separate destination. See [maintainer instructions](https://github.com/ibloud/50-ways-to-leave-another/blob/main/AGENTS.md).
 
 Markdown remains the editable source. Static HTML pages provide the public
 reading experience, including links between guides, research and templates.
