@@ -2305,3 +2305,45 @@ body.discovery-demo .pixie-launcher { background:var(--cream);color:var(--ink); 
     .home-flow .chapter-links { gap: .5rem; }
   }
 }
+
+/* Optional ecosystem house spot; preserve the full original artwork and existing reading scale. */
+@layer site {
+  .home-flow .house-spot {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr));
+    gap: clamp(1rem,3vw,2rem);
+    align-items: start;
+    padding: clamp(.75rem,2.5vw,1.5rem);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+  }
+  .home-flow .house-spot > img {
+    display: block;
+    width: 100%;
+    max-inline-size: 100%;
+    height: auto;
+    border-radius: 8px;
+    align-self: center;
+  }
+  .home-flow .house-spot-copy {
+    min-width: 0;
+  }
+  .home-flow .house-spot-copy .eyebrow { margin-block: 0 .4rem; }
+  .home-flow .house-spot-copy h2 { margin-block: 0 .75rem; }
+  .home-flow .house-spot-copy p:not(.eyebrow) { margin-block: .75rem; }
+  .home-flow .house-spot-copy .actions { margin-block: 1rem; }
+  .home-flow .house-spot-copy .actions .text-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    max-width: 100%;
+    border-bottom: 0;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+  .home-flow .house-spot-copy .house-spot-note { color: var(--muted); }
+  @media (max-width: 760px) {
+    .home-flow .house-spot { grid-template-columns: minmax(0,1fr); }
+  }
+}
